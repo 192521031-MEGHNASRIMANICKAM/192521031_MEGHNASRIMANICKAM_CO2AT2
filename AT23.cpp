@@ -74,4 +74,3 @@ int main() {
     Warehouse::showTotal();
     return 0;
 }
-/
